@@ -1,6 +1,9 @@
-import { PrismaClient } from './generated/client';
+import generatedClient from './generated/client/index.js';
 
-const globalForPrisma = globalThis as unknown as { prisma: PrismaClient };
+const { PrismaClient } = generatedClient;
+
+type PrismaClientInstance = InstanceType<typeof PrismaClient>;
+const globalForPrisma = globalThis as unknown as { prisma: PrismaClientInstance };
 
 export const prisma =
   globalForPrisma.prisma ??
