@@ -11,11 +11,16 @@
     "studio": "prisma studio",
     "db:seed": "ts-node prisma/seed.ts"
   },
+  "prisma": {
+    "seed": "ts-node prisma/seed.ts"
+  },
   "dependencies": {
-    "@prisma/client": "^5.11.0"
+    "@prisma/client": "^5.11.0",
+    "bcrypt": "^6.0.0"
   },
   "devDependencies": {
     "@owlspire/tsconfig": "*",
+    "@types/bcrypt": "^6.0.0",
     "prisma": "^5.11.0",
     "ts-node": "^10.9.2",
     "typescript": "^5.4.5"

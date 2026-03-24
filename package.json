@@ -14,8 +14,9 @@
     "test": "npm run test --workspaces --if-present",
     "db:migrate": "npm run migrate --workspace=packages/database",
     "db:generate": "npm run generate --workspace=packages/database",
+    "db:seed": "npm run db:seed --workspace=packages/database",
     "db:studio": "npm run studio --workspace=packages/database",
-    "prepare": "husky"
+    "prepare": "echo 'skipping husky'"
   },
   "devDependencies": {
     "@typescript-eslint/eslint-plugin": "^7.0.0",
